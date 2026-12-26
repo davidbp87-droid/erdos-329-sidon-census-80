@@ -1,5 +1,8 @@
 Subject: PARTIAL result on Erdős Problem #329 — exact Sidon-subset census by cardinality, n ≤ 80
 
+> **Correction / citation update (2026-12-26).** The by-cardinality breakdown was already in OEIS A381476 through n=60, and the totals through n=80 in OEIS A143823 (submission t9fowf). Only the breakdown for 61≤n≤80 may be new. Any broader novelty wording below is withdrawn. This correction supersedes any contrary novelty, priority, sharpness or wording claim anywhere below in this package. Signed: David Balsa <davidbp87@gmail.com>. Consent to publish: yes. AI disclosure: prepared with Muse Spark 1.3; David Balsa did not personally check this work. No peer review. Finite partial result only — not a complete solution and not prize-eligible.
+
+
 Hello,
 
 I am submitting a finite partial result on Erdős Problem #329 (limsup
